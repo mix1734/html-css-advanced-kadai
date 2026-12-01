@@ -97,7 +97,7 @@ PC用のスタイル
     padding-left: 0;
   }
 
-  #nav-sp > li {
+  #nav-sp li {
     list-style: none;
   }
 
@@ -115,20 +115,20 @@ PC用のスタイル
     display: block;
   }
 
-  #nav-sp>a:link {
+  #nav-sp a:link {
     color: #ffffff;
   }
 
-  #nav-sp>a:visited {
+  #nav-sp a:visited {
     color: #ffffff;
   }
 
-  #nav-sp>a:hover {
+  #nav-sp a:hover {
     color: #ffffff;
     text-decoration: underline;
   }
 
-  #nav-sp>a:active {
+  #nav-sp a:active {
     color: #ffffff;
   }
 
